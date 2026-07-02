@@ -20,7 +20,7 @@ Proyek ini dibagi menjadi tiga bagian utama sesuai dengan instruksi soal:
   ```
 
 - Akses Server:
-  Buka browser dan kunjungi http://localhost:3000
+  http://localhost:3000
 
 - Dokumentasi API Endpoint:
   
@@ -82,7 +82,7 @@ Proyek ini dibagi menjadi tiga bagian utama sesuai dengan instruksi soal:
   #### Pilihan 1: Berdasarkan Scheduler (Otomatis sesuai Jadwal Cron)
   Menjalankan aplikasi utama yang mengontrol seluruh jadwal *automation* otomatis.
   ```bash
-  node home/app.js
+  node home/cron/app.js
   ```
 
   #### Pilihan 2: Eksekusi Langsung (Manual / Tanpa Menunggu Jadwal)
@@ -90,11 +90,11 @@ Proyek ini dibagi menjadi tiga bagian utama sesuai dengan instruksi soal:
   
   * **Menjalankan Pengumpul Data:**
     ```bash
-    node home/collect.js
+    node home/cron/collect.js
     ```
   * **Menjalankan Pembersih Data:**
     ```bash
-    node home/cleaning.js
+    node home/cron/cleaning.js
     ```
 
 ### 3. Database Query (Soal No. 3)
