@@ -19,7 +19,7 @@ function runDataCleansing() {
         
         const umurFileMs = waktuSekarang - infoFile.mtimeMs;
 
-        if (umurFileMs < TIGA_PULUH_HARI_MS) {
+        if (umurFileMs > TIGA_PULUH_HARI_MS) {
           fs.unlinkSync(jalurFileUtuh);
           console.log(`[PEMBERSIHAN] Berhasil menghapus file usang: ${file}`);
           jumlahFileDihapus++;

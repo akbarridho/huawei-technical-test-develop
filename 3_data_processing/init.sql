@@ -6,7 +6,8 @@ CREATE TABLE employees (
     join_date DATE,
     release_date DATE,
     year_of_experience NUMERIC,
-    salary INT
+    salary INT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
 -- Masukkan Data Awal dari Gambar

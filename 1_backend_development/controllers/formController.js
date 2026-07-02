@@ -4,11 +4,6 @@ class FormulirController {
     static getAll(req, res) {
         try {
             const data = FormulirModel.getAll();
-            // res.status(200).json({
-            //     success: true,
-            //     total_data: data.length,
-            //     data: data
-            // });
             res.status(200).json(data);
         } catch (error) {
             res.status(500).json({ success: false, message: 'Internal server error' });
