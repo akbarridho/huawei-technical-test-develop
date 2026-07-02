@@ -1,0 +1,42 @@
+# Technical Test Development
+
+## Struktur Proyek
+
+Proyek ini dibagi menjadi tiga bagian utama sesuai dengan instruksi soal:
+
+- 1_backend_development (Express.js).
+- 2_automation_testing (System Monitoring & Cron).
+- 3_data_processing (SQL Scripts berdasarkan data tabel).
+
+## Panduan Menjalankan Aplikasi
+
+### 1. Backend Development (Soal No. 1)
+
+- Cara Jalankan:
+    ```
+  cd 1_backend_development
+  npm i
+  npx nodemon app.js
+    ```
+
+- Akses:
+  Buka browser dan kunjungi http://localhost:3000
+
+### 2. Automation Testing (Soal No. 2)
+
+- Jadwal Cron:
+  - Collector (Pengumpul Data): Berjalan pukul 08:00, 12:00, dan 15:00 WIB.
+  - Cleanser (Pembersih Data): Berjalan pukul 00:00 WIB (Menghapus file > 30 hari).
+
+- Cara Jalankan:
+    ```
+  cd 2_automation_testing
+  npm i
+  node home/app.js
+    ```
+
+### 3. Database Query (Soal No. 3)
+
+- Urutan Eksekusi:
+  1. Jalankan "init.sql" untuk create tabel dan seeding data.
+  2. Jalankan "queries.sql" untuk melihat solusi tugas 1 sampai 5.

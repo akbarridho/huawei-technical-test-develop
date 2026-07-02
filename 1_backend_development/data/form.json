@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nama": "John Doe",
+    "email": "john_doe@gmail.com",
+    "created_at": "2023-01-01T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "nama": "Wewe",
+    "email": "wewe@gmail.com",
+    "created_at": "2026-07-02T06:39:01.576Z"
+  }
+]
