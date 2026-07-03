@@ -22,6 +22,9 @@ Proyek ini dibagi menjadi tiga bagian utama sesuai dengan instruksi soal:
 - Akses Server:
   http://localhost:3000
 
+- Cara Pengujian:
+  Endpoint API di bawah ini dapat diuji dan dicoba langsung menggunakan aplikasi **Postman**, **Insomnia**, atau alat pengujian API sejenisnya.
+
 - Dokumentasi API Endpoint:
   
   #### A. GET /formulir
@@ -69,6 +72,9 @@ Proyek ini dibagi menjadi tiga bagian utama sesuai dengan instruksi soal:
 - Jadwal Cron:
   - Collector (Pengumpul Data): Berjalan pukul 08:00, 12:00, dan 15:00 WIB.
   - Cleanser (Pembersih Data): Berjalan pukul 00:00 WIB (Menghapus file > 30 hari).
+
+- Informasi Penyimpanan:
+  File CSV hasil dari proses *collect* (pengumpulan data) akan otomatis disimpan ke dalam folder `cron`.
 
 - Cara Jalankan:
   Pastikan Anda sudah masuk ke folder proyek dan menginstal dependensi terlebih dahulu:
